@@ -1,0 +1,6 @@
+0 American Goldfinch
+1 Barn owl
+2 Carmine Bee-eater
+3 Downy Woodpecker
+4 Emperor Pengun
+5 Flamingo
